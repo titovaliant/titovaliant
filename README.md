@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @titovaliant
 - 👀 I’m interested in Software Quality Assurance/Test Engineer and Project Manager
 - 🌱 For WEB Tech I’m learning HTML, CSS, JAVASCRIPT, NODE.JS, REACT.JS, PostgresSQL, Firebase.
-- 🌱 For QA Testing I’m learning Postman, Katalon Studio, Selenium with Python, Robot Framework.
+- 🌱 For QA Testing I’m learning Postman, Katalon Studio, Selenium with Python, Robot Framework, and Playwright.
 - 💞️ I’m looking to collaborate on WEB Developer or Software Quality Assurance/Test Engineer.
 - 📫 How to reach me LinkedIn: https://www.linkedin.com/in/titovaliantmuhammad/
 
